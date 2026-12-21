@@ -1,0 +1,262 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #100d1c;
+    color: #f5f3ff;
+}
+
+
+
+header {
+    background: linear-gradient(135deg, #251347, #51258c, #8b36c9);
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+    border-bottom: 2px solid #a855f7;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e9d5ff;
+    font-size: 14px;
+}
+
+
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+
+.card {
+    background: #1b162b;
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid #392957;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    border-color: #9333ea;
+    box-shadow: 0 8px 30px rgba(147, 51, 234, 0.12);
+}
+
+.card h2 {
+    color: #c084fc;
+    margin-bottom: 22px;
+    font-size: 21px;
+}
+
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: #110d1e;
+    color: white;
+    border: 1px solid #493765;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #9586aa;
+}
+
+input:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.15);
+}
+
+
+button,
+.import-btn {
+    background: linear-gradient(135deg, #9333ea, #c026d3);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+button:hover,
+.import-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(192, 38, 211, 0.3);
+    filter: brightness(1.15);
+}
+
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background: linear-gradient(145deg, #251b3b, #1a142b);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid #493765;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #c084fc;
+}
+
+.stat-card h3 {
+    color: #c4b5d8;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 34px;
+    font-weight: 800;
+    color: #d8a4ff;
+}
+
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 16px 12px;
+    text-align: center;
+    border-bottom: 1px solid #392957;
+}
+
+th {
+    background: #35204f;
+    color: #e9d5ff;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #e4d9f2;
+    font-size: 13px;
+}
+
+tr:hover {
+    background: #29203d;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background: #be3155;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.delete-btn:hover {
+    background: #e11d48;
+}
+
+/* FILE BUTTONS */
+
+.file-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+.reset-btn {
+    background: #b7791f;
+}
+
+.reset-btn:hover {
+    background: #d69e36;
+}
+
+/* MESSAGES */
+
+#message,
+#fileMessage,
+#emptyMessage {
+    margin-top: 14px;
+    color: #d8b4fe;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #1b142b;
+    color: #bba9d1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    border-top: 1px solid #392957;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    main {
+        width: 94%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .file-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .file-buttons button,
+    .import-btn {
+        text-align: center;
+    }
+}
