@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="calculator.png">
+    </head>
+    <body>
+        <div class="container1">
+            <div class="container2">
+                <div id="display"><p class="display"></p></div>
+            </div>
+            <div class="container3">
+                    <button class="type1" onclick="clearContent('All Clear')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">AC</button>
+                    <button class="type1" onclick="clearContent('Clear')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">CLR</button>
+                    <button class="type1" onclick="display('^')"onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">^</button>
+                    <button class="type1" onclick="display('/')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">/</button>
+                    <button class="type2" onclick="display('7')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">7</button>
+                    <button class="type2" onclick="display('8')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">8</button>
+                    <button class="type2" onclick="display('9')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">9</button>
+                    <button class="type1" onclick="display('*')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">*</button>
+                    <button class="type2" onclick="display('4')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">4</button>
+                    <button class="type2" onclick="display('5')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">5</button>
+                    <button class="type2" onclick="display('6')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">6</button>
+                    <button class="type1" onclick="display('-')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">-</button>
+                    <button class="type2" onclick="display('1')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">1</button>
+                    <button class="type2" onclick="display('2')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">2</button>
+                    <button class="type2" onclick="display('3')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">3</button>
+                    <button class="type1" onclick="display('+')" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)">+</button>
+                    <button class="type2" onclick="display('%')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">%</button>
+                    <button class="type2" onclick="display('0')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">0</button>
+                    <button class="type2" onclick="display('.')" onmousedown="buttonDown(this,2)" onmouseup="buttonUp(this,2)">.</button>
+                    <button class="type1" onmousedown="buttonDown(this,1)" onmouseup="buttonUp(this,1)" onclick="calculateResult()">=</button>
+                    </div>
+                    </div>
+                    <script src="javascript.js" defer></script>
+                </body>
+                </html>
